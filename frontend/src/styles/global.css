@@ -253,3 +253,31 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* 出车交接手机对数入口横幅（车辆检查 / 急救包清单页） */
+.mobile-entry-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 4px 0 14px;
+  padding: 14px 16px;
+  border: 1px solid #9fc3b2;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f1f8f4 0%, #e6f0ea 100%);
+  color: #163e32;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgb(23 60 50 / 8%);
+}
+.mobile-entry-banner:hover {
+  border-color: #175849;
+  box-shadow: 0 6px 18px rgb(23 60 50 / 12%);
+}
+.mobile-entry-icon { font-size: 26px; line-height: 1; }
+.mobile-entry-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.mobile-entry-text strong { font-size: 15px; }
+.mobile-entry-text small { font-size: 12.5px; color: #50665e; line-height: 1.5; }
+.mobile-entry-arrow { font-size: 13px; font-weight: 800; white-space: nowrap; color: #175849; }
+@media (max-width: 640px) {
+  .mobile-entry-banner { flex-wrap: wrap; }
+  .mobile-entry-arrow { width: 100%; }
+}

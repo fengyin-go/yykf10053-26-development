@@ -15,6 +15,20 @@
       </div>
     </header>
 
+    <RouterLink
+      v-if="meta.key === 'medkit' || meta.key === 'gear'"
+      class="mobile-entry-banner"
+      data-testid="mobile-kit-handover-entry"
+      to="/kit-handover"
+    >
+      <span class="mobile-entry-icon" aria-hidden="true">📱</span>
+      <span class="mobile-entry-text">
+        <strong>手机端 · 出车交接包内实物对数</strong>
+        <small>以已确认补料量核对必带物品；车辆核对仅限实际随车包体，未知数量入待复核，车检缺件签注回写下一班补料待办</small>
+      </span>
+      <span class="mobile-entry-arrow">进入手机核对 →</span>
+    </RouterLink>
+
     <div class="stat-row">
       <article v-for="item in stats" :key="item.label" class="stat-card">
         <span class="stat-label">{{ item.label }}</span>
